@@ -6,4 +6,4 @@ Nota: bitácora del curso de Git; cada sección documenta una técnica.
 ### Capacidad 3: ramas y fusiones
 
 Esta es una prueba para conseguir un achievement 
-1
+2
